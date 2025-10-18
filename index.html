@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải Mã Mô Hình BS+ | Chiến Lược Cho SuKids Studio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="container mx-auto p-4 md:p-8">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-black text-[#073B4C] leading-tight">Giải Mã Mô Hình BS+</h1>
+            <p class="text-xl text-[#118AB2] mt-2 font-semibold">Xây Dựng Thương Hiệu Bền Vững Cho SuKids Studio</p>
+        </header>
+
+        <main class="space-y-12">
+            <section id="intro" class="bg-white rounded-lg shadow-xl p-6 md:p-8 text-center">
+                <h2 class="text-3xl font-bold text-[#073B4C] mb-4">Từ Bề Nổi Đơn Giản... Đến Chiều Sâu Đáng Giá</h2>
+                <p class="max-w-3xl mx-auto text-gray-600 mb-6">Nhìn qua, mô hình BS+ có vẻ chỉ là 3 bước đơn giản. Nhưng giá trị thực sự, giống như một tảng băng trôi, nằm ở phần chìm – nơi chứa đựng kinh nghiệm, dữ liệu và các công cụ chuyên môn để biến lý thuyết thành chiến lược hiệu quả, đo lường được.</p>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-white">
+                    <div class="bg-[#118AB2] rounded-lg p-6">
+                        <span class="text-5xl font-black">90%</span>
+                        <p class="mt-2 font-semibold">Giá trị chiến lược nằm ở chiều sâu phân tích, nghiên cứu và quy trình bài bản.</p>
+                    </div>
+                    <div class="bg-[#06D6A0] rounded-lg p-6">
+                        <span class="text-5xl font-black">10%</span>
+                        <p class="mt-2 font-semibold">Chỉ là bộ khung 3 bước đơn giản mà bạn thấy trên bề mặt.</p>
+                    </div>
+                    <div class="bg-[#FFD166] rounded-lg p-6 text-[#073B4C]">
+                        <span class="text-5xl font-black">100%</span>
+                        <p class="mt-2 font-semibold">Kết quả đầu tư vào một thương hiệu bền vững, thoát khỏi cuộc chiến về giá.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="roadmap">
+                <h2 class="text-3xl font-bold text-[#073B4C] mb-6 text-center">Lộ Trình 3 Giai Đoạn Thực Chiến</h2>
+                 <div class="flex flex-col md:flex-row justify-center items-center md:items-stretch space-y-8 md:space-y-0 md:space-x-4">
+                    <div class="w-full md:w-1/3 bg-white rounded-lg shadow-lg p-6 text-center flex flex-col">
+                        <div class="w-16 h-16 bg-[#118AB2] text-white text-3xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">1</div>
+                        <h3 class="text-xl font-bold text-[#073B4C]">Huấn Luyện</h3>
+                        <p class="text-gray-600 my-2 flex-grow">Xây dựng nền móng và DNA thương hiệu thông qua 5 buổi workshop chuyên sâu.</p>
+                        <p class="font-bold text-[#118AB2] mt-auto">Sản phẩm: Bản Đồ Tư Duy Chiến Lược</p>
+                    </div>
+                    
+                    <div class="self-center text-4xl text-[#FFD166] font-thin transform md:-translate-y-4 hidden md:block">→</div>
+
+                    <div class="w-full md:w-1/3 bg-white rounded-lg shadow-lg p-6 text-center flex flex-col">
+                        <div class="w-16 h-16 bg-[#06D6A0] text-white text-3xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">2</div>
+                        <h3 class="text-xl font-bold text-[#073B4C]">Nghiên Cứu Thị Trường</h3>
+                        <p class="text-gray-600 my-2 flex-grow">Thấu hiểu "sự thật ngầm hiểu" của khách hàng thông qua phỏng vấn và khảo sát diện rộng.</p>
+                        <p class="font-bold text-[#06D6A0] mt-auto">Sản phẩm: Báo Cáo Insight Khách Hàng</p>
+                    </div>
+
+                    <div class="self-center text-4xl text-[#FFD166] font-thin transform md:-translate-y-4 hidden md:block">→</div>
+
+                    <div class="w-full md:w-1/3 bg-white rounded-lg shadow-lg p-6 text-center flex flex-col">
+                        <div class="w-16 h-16 bg-[#FF6B6B] text-white text-3xl font-bold rounded-full flex items-center justify-center mx-auto mb-4">3</div>
+                        <h3 class="text-xl font-bold text-[#073B4C]">Đề Xuất Chiến Lược</h3>
+                        <p class="text-gray-600 my-2 flex-grow">Biến insight thành kế hoạch hành động chi tiết về trải nghiệm, nội dung và truyền thông.</p>
+                        <p class="font-bold text-[#FF6B6B] mt-auto">Sản phẩm: Bản Kế Hoạch Hành Động Chi Tiết</p>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-start">
+                <div class="bg-white rounded-lg shadow-md p-6 lg:col-span-2">
+                     <h3 class="text-2xl font-bold text-[#073B4C] text-center mb-4">Giai Đoạn 1: Thổi "Linh Hồn" Cho Thương Hiệu</h3>
+                     <p class="text-center text-gray-600 mb-6">5 buổi workshop không phải là lý thuyết, mà là quá trình làm việc trực tiếp để tạo ra cuốn "cẩm nang thương hiệu" độc quyền cho SuKids.</p>
+                </div>
+                
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h4 class="text-lg font-bold text-[#073B4C] text-center mb-2">Thành Phần Giai Đoạn 1</h4>
+                     <p class="text-center text-gray-500 text-sm mb-4">Mỗi buổi workshop là một mảnh ghép quan trọng xây dựng nên nền móng thương hiệu vững chắc.</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="stage1Chart"></canvas>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6">
+                    <h4 class="text-lg font-bold text-[#073B4C] text-center mb-2">Định Vị Tính Cách Thương Hiệu</h4>
+                    <p class="text-center text-gray-500 text-sm mb-4">SuKids sẽ là ai trong tâm trí khách hàng? Một "Người Chăm Sóc" tận tụy hay một "Người Sáng Tạo" phá cách?</p>
+                    <div class="chart-container h-80 md:h-96">
+                        <canvas id="archetypeChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 lg:col-span-2">
+                    <h3 class="text-2xl font-bold text-[#073B4C] text-center mb-4">Giai Đoạn 2: Thấu Hiểu Điều Khách Hàng Không Nói</h3>
+                    <p class="text-center text-gray-600 mb-6">Dữ liệu thô chỉ là bề nổi. Chuyên môn của chúng tôi là lặn sâu xuống dưới để tìm ra "sự thật ngầm hiểu" (insight) – thứ quyết định hành vi mua hàng và thay đổi toàn bộ chiến lược.</p>
+                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                        <div>
+                             <h4 class="text-lg font-bold text-[#073B4C] text-center mb-2">Điều Khách Hàng NÓI & Điều Họ THỰC SỰ Muốn</h4>
+                             <p class="text-center text-gray-500 text-sm mb-4">Nghiên cứu chỉ ra sự khác biệt lớn giữa những yêu cầu bề mặt và những nhu cầu cảm xúc sâu thẳm của các bà mẹ.</p>
+                            <div class="chart-container h-96">
+                                <canvas id="insightChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="bg-[#073B4C] text-white rounded-lg p-8">
+                             <p class="text-lg text-[#FFD166] font-semibold">DỮ LIỆU BỀ MẶT</p>
+                             <p class="text-3xl font-bold">"70% muốn ảnh tự nhiên"</p>
+                             <hr class="my-4 border-gray-500">
+                             <p class="text-lg text-[#06D6A0] font-semibold">SỰ THẬT NGẦM HIỂU (INSIGHT)</p>
+                             <p class="text-xl font-semibold">"Điều mẹ thực sự mua là 'SỰ YÊN TÂM' rằng con họ được vui vẻ và là chính mình, không phải là một 'công cụ tạo dáng'. Ảnh đẹp chỉ là kết quả của trải nghiệm đó."</p>
+                        </div>
+                     </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-md p-6 lg:col-span-2">
+                    <h3 class="text-2xl font-bold text-[#073B4C] text-center mb-4">Giai Đoạn 3: Biến Insight Thành Hành Động</h3>
+                    <p class="text-center text-gray-600 mb-6">Từ những thấu hiểu sâu sắc, chúng tôi xây dựng một bản kế hoạch hành động chi tiết, từ việc cải thiện nhỏ nhất trong trải nghiệm khách hàng đến chiến lược nội dung dài hạn.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                             <h4 class="text-lg font-bold text-[#073B4C] text-center mb-2">Phân Bổ Nguồn Lực Cho Nội Dung 3H</h4>
+                             <p class="text-center text-gray-500 text-sm mb-4">Mô hình Hero-Hub-Help giúp tạo ra một hệ sinh thái nội dung đa dạng: vừa giúp ích, vừa kết nối, vừa tạo ra sự bùng nổ cho thương hiệu.</p>
+                            <div class="chart-container h-80">
+                                <canvas id="contentChart"></canvas>
+                            </div>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-[#073B4C] text-center mb-2">Đo Lường Thành Công Bằng Con Số</h4>
+                            <p class="text-center text-gray-500 text-sm mb-4">Mọi chiến lược đều vô nghĩa nếu không đo lường được. Chúng tôi thiết lập các chỉ số KPI rõ ràng để theo dõi hiệu quả và tối ưu hóa liên tục.</p>
+                             <ul class="space-y-3 mt-6 text-gray-700">
+                                <li class="flex items-center p-3 bg-gray-50 rounded-lg"><span class="text-2xl mr-4">📈</span> Tỷ lệ khách hàng quay lại</li>
+                                <li class="flex items-center p-3 bg-gray-50 rounded-lg"><span class="text-2xl mr-4">🤝</span> Số lượng khách hàng từ giới thiệu</li>
+                                <li class="flex items-center p-3 bg-gray-50 rounded-lg"><span class="text-2xl mr-4">💬</span> Chi phí trên mỗi tin nhắn qualifed</li>
+                                <li class="flex items-center p-3 bg-gray-50 rounded-lg"><span class="text-2xl mr-4">❤️</span> Mức độ tương tác trên mạng xã hội</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <section id="conclusion" class="bg-[#073B4C] text-white rounded-lg shadow-xl p-8 text-center">
+                 <h2 class="text-3xl font-bold mb-6">Bạn Đang Đầu Tư Vào Điều Gì?</h2>
+                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                     <div class="flex flex-col items-center">
+                        <div class="text-6xl mb-3">🧠</div>
+                         <h3 class="text-xl font-bold text-[#06D6A0] mb-2">Tư Duy & Tầm Nhìn Chiến Lược</h3>
+                         <p class="text-gray-300">Năng lực giúp bạn nhìn xa hơn, thoát khỏi cuộc chiến về giá và xây dựng lợi thế cạnh tranh bền vững.</p>
+                     </div>
+                      <div class="flex flex-col items-center">
+                        <div class="text-6xl mb-3">🎯</div>
+                         <h3 class="text-xl font-bold text-[#FFD166] mb-2">Dữ Liệu & Thấu Hiểu Khách Hàng</h3>
+                         <p class="text-gray-300">Cơ sở để đưa ra những quyết định kinh doanh đúng đắn, chạm đến cảm xúc sâu thẳm của khách hàng.</p>
+                     </div>
+                      <div class="flex flex-col items-center">
+                        <div class="text-6xl mb-3">⚙️</div>
+                         <h3 class="text-xl font-bold text-[#FF6B6B] mb-2">Hệ Thống & Quy Trình Bài Bản</h3>
+                         <p class="text-gray-300">Nền tảng giúp bạn vận hành trơn tru, mang lại trải nghiệm đồng nhất và chuyên nghiệp cho mọi khách hàng.</p>
+                     </div>
+                 </div>
+            </section>
+        </main>
+        
+        <footer class="text-center mt-12 py-6 border-t border-gray-300">
+            <p class="text-gray-500">Bản quyền © 2025 | Infographic được tạo để trình bày Mô hình BS+.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const tooltipTitleCallback = {
+            plugins: {
+                tooltip: {
+                    callbacks: {
+                        title: function(tooltipItems) {
+                            const item = tooltipItems[0];
+                            let label = item.chart.data.labels[item.dataIndex];
+                            if (Array.isArray(label)) {
+                              return label.join(' ');
+                            } else {
+                              return label;
+                            }
+                        }
+                    }
+                }
+            }
+        };
+        
+        const COLORS = {
+            coral: '#FF6B6B',
+            yellow: '#FFD166',
+            green: '#06D6A0',
+            blue: '#118AB2',
+            darkBlue: '#073B4C'
+        };
+
+        const processLabel = (label) => {
+            if (label.length > 16) {
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = '';
+                words.forEach(word => {
+                    if ((currentLine + ' ' + word).trim().length > 16) {
+                        lines.push(currentLine.trim());
+                        currentLine = word;
+                    } else {
+                        currentLine = (currentLine + ' ' + word).trim();
+                    }
+                });
+                if (currentLine) {
+                    lines.push(currentLine.trim());
+                }
+                return lines;
+            }
+            return label;
+        };
+        
+        new Chart(document.getElementById('stage1Chart'), {
+            type: 'doughnut',
+            data: {
+                labels: ['Mô Hình Kinh Doanh', 'Điểm Khác Biệt', 'Hình Mẫu Thương Hiệu', ['Giá Trị Cốt Lõi', '& Định Vị (2 buổi)']],
+                datasets: [{
+                    label: 'Buổi Workshop',
+                    data: [1, 1, 1, 2],
+                    backgroundColor: [COLORS.blue, COLORS.green, COLORS.yellow, COLORS.coral],
+                    borderColor: '#FFFFFF',
+                    borderWidth: 4,
+                    hoverOffset: 8
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    ...tooltipTitleCallback.plugins,
+                    legend: {
+                        position: 'bottom',
+                    }
+                }
+            }
+        });
+        
+        new Chart(document.getElementById('archetypeChart'), {
+            type: 'radar',
+            data: {
+                labels: ['Tận tâm', 'Sáng tạo', 'An toàn', 'Độc đáo', 'Thấu hiểu', 'Phá cách'],
+                datasets: [
+                    {
+                        label: 'Người Chăm Sóc',
+                        data: [9, 3, 10, 2, 9, 2],
+                        fill: true,
+                        backgroundColor: 'rgba(255, 107, 107, 0.2)',
+                        borderColor: COLORS.coral,
+                        pointBackgroundColor: COLORS.coral,
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: COLORS.coral
+                    },
+                    {
+                        label: 'Người Sáng Tạo',
+                        data: [4, 9, 3, 10, 5, 9],
+                        fill: true,
+                        backgroundColor: 'rgba(17, 138, 178, 0.2)',
+                        borderColor: COLORS.blue,
+                        pointBackgroundColor: COLORS.blue,
+                        pointBorderColor: '#fff',
+                        pointHoverBackgroundColor: '#fff',
+                        pointHoverBorderColor: COLORS.blue
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: '#e2e8f0' },
+                        grid: { color: '#e2e8f0' },
+                        pointLabels: { font: { size: 12 }, color: '#4a5568' },
+                        suggestedMin: 0,
+                        suggestedMax: 10
+                    }
+                },
+                ...tooltipTitleCallback
+            }
+        });
+
+        new Chart(document.getElementById('insightChart'), {
+            type: 'bar',
+            data: {
+                labels: ['Yếu tố quyết định', 'Nỗi lo lớn nhất', 'Kết quả mong đợi'],
+                datasets: [
+                    {
+                        label: 'Điều khách hàng NÓI',
+                        data: [7, 4, 8],
+                        backgroundColor: 'rgba(255, 209, 102, 0.7)',
+                        borderColor: COLORS.yellow,
+                        borderWidth: 2
+                    },
+                    {
+                        label: 'Điều họ THỰC SỰ MUỐN',
+                        data: [9, 8, 9],
+                        backgroundColor: 'rgba(6, 214, 160, 0.7)',
+                        borderColor: COLORS.green,
+                        borderWidth: 2
+                    }
+                ]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        grid: {
+                            display: false
+                        },
+                         ticks: {
+                            display: false
+                        }
+                    },
+                    y: {
+                        grid: {
+                            display: false
+                        }
+                    }
+                },
+                ...tooltipTitleCallback
+            }
+        });
+
+        const contentLabels = ['Nội dung giúp ích (Help)', 'Nội dung kết nối (Hub)', 'Nội dung bùng nổ (Hero)'].map(processLabel);
+        new Chart(document.getElementById('contentChart'), {
+            type: 'bar',
+            data: {
+                labels: contentLabels,
+                datasets: [{
+                    label: 'Tỷ trọng nguồn lực',
+                    data: [70, 20, 10],
+                    backgroundColor: [COLORS.green, COLORS.blue, COLORS.coral],
+                    borderRadius: 5,
+                    barPercentage: 0.6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    ...tooltipTitleCallback.plugins,
+                    legend: {
+                        display: false
+                    },
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        title: {
+                            display: true,
+                            text: '%'
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
